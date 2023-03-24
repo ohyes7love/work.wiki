@@ -23,3 +23,8 @@
 - "시퀀스 최대값 변경" 버튼을 클릭하여 redis의 seq 값을 '9999999998'로 변경한다.
 - "seq 요청" 버튼을 클릭하면 '9999999999' 값이 조회되고, 다시 조회하면 오류가 발생한다.
 - ![image](https://user-images.githubusercontent.com/70003300/227530177-47d75aa3-fc22-4758-b615-7b14168339e6.png)
+---
+
+### 5. 시퀀스 초기화
+- "시퀀스초기화" 버튼을 클릭하여 시퀀스의 값을 0으로 초기화한다.
+- ![image](https://user-images.githubusercontent.com/70003300/227531558-d34b6d05-549d-401e-b3bc-b2de0d4cac84.png)
