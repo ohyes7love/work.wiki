@@ -11,3 +11,7 @@
 ### 3. App Server & Nginx 기동
 - startAppServer.bat 파일을 더블클릭하여 기동합니다.
 - ![image](https://user-images.githubusercontent.com/70003300/227478688-eb0bb8d3-2e2c-4521-9305-207061afda0e.png)
+---
+
+### 4. 기동 서버 구성도
+- ![image](https://user-images.githubusercontent.com/70003300/227481034-f44b2ab6-7b75-4034-861d-fc13d2690abd.png)
