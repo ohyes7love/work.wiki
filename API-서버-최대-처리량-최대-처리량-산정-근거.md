@@ -9,7 +9,7 @@
 - 임계점 까지 성능테스트를 통해 산정
 - ![image](https://user-images.githubusercontent.com/70003300/227732997-6a3d9081-86a4-41ff-a413-a5ced99c9768.png)
 - 테스트 환경:
-  - 로컬 PC
+  - 로컬 PC에서 수행
   - 하드웨어: Intel(R) Core(TM) i5-7500 CPU @ 3.40GHz, 16GB RAM, 512GB SSD
 - 성능테스트 방법:
   - Apache JMeter 부하테스트 도구를 이용하여 부하를 생성하고, 최대 처리량을 측정함.
