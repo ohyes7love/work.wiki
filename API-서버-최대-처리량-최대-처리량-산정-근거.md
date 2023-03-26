@@ -1,13 +1,13 @@
 ## 1. API 서버 최대 처리량
 - 최대 처리량: 1379 TPS (Transactions Per Second)
-- ![image](https://user-images.githubusercontent.com/70003300/227732867-49126e22-3897-4c16-8c29-a837359500ff.png)
+  - ![image](https://user-images.githubusercontent.com/70003300/227732867-49126e22-3897-4c16-8c29-a837359500ff.png)
 - 최대 동시접속자수: 414명
-- ![image](https://user-images.githubusercontent.com/70003300/227732906-727a856d-ffbc-475e-9dd7-23d621313164.png)
+  - ![image](https://user-images.githubusercontent.com/70003300/227732906-727a856d-ffbc-475e-9dd7-23d621313164.png)
 ---
 
 ## 2. 최대 처리량 산정근거
 - 처리량 임계점 까지 성능테스트를 통해 산정하였습니다.
-- ![image](https://user-images.githubusercontent.com/70003300/227732997-6a3d9081-86a4-41ff-a413-a5ced99c9768.png)
+  - ![image](https://user-images.githubusercontent.com/70003300/227732997-6a3d9081-86a4-41ff-a413-a5ced99c9768.png)
 - 테스트 환경:
   - 로컬 PC
   - 하드웨어: Intel(R) Core(TM) i5-7500 CPU @ 3.40GHz, 16GB RAM, 512GB SSD
