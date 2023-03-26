@@ -6,6 +6,10 @@
 ### 2. Redis Server 기동
 - 압축해제한 폴더로 들어가 startRedisServer.bat 파일을 더블클릭하여 기동합니다.
 - ![image](https://user-images.githubusercontent.com/70003300/227477872-12e633c1-4dba-4105-bf3f-afd69fb2c16c.png)
+- window가 차단하는 경우 "추가정보"를 클릭하여주시고 실행 버튼을 눌러 실행하여주세요.(3번에도 해당)
+- ![image](https://user-images.githubusercontent.com/70003300/227765773-66a69a18-47df-4b5f-91fa-cdaa135e698b.png)
+- window 방화벽에서 차단하는 기능을 엑세스 허용 하여주세요.(3번에도 해당)
+- ![image](https://user-images.githubusercontent.com/70003300/227765833-9e8aa2cc-ffc6-4dfd-a47e-ae19219656ba.png)
 ---
 
 ### 3. App Server & Nginx 기동
